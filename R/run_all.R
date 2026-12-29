@@ -1,0 +1,5 @@
+# Run the whole project from the repository root: source("R/run_all.R")
+source("R/01_school_density.R")
+source("R/02_classes_per_students.R")
+source("R/03_pharmacies.R")
+source("R/04_doctor_surgeries.R")

@@ -1,0 +1,44 @@
+DATA SOURCES
+============
+
+All files are in data/raw/. They have been renamed in English; their content keeps
+the original Italian column names. Do not re-save them with Excel: leading zeros
+may be lost.
+
+1. schools_2023_2024.csv
+   Content:   register of schools in Piedmont, school year 2023/24
+   Source:    Regione Piemonte, "Scuole piemontesi" (CC BY 4.0)
+   Link:      https://www.dati.piemonte.it/#/catalogodetail/regpie_ckan_ckan2_yucca_sdp_smartdatanet.it_ScuolePiemontesi_14372
+   Variables: Annoscolastico, Provincia, Comune, Gradoscolastico
+   Note:      only the 2023/24 rows are included. The full file (school years since
+              1980/81, about 63 MB) can be downloaded from the link.
+
+2. preschool.csv, lower_secondary.csv, upper_secondary.csv
+   Content:   schools, classes and students in 2023, by territory
+   Source:    Istat, IstatData
+   Link:      https://esploradati.istat.it/
+   Variables: REF_AREA, Territorio, DATA_TYPE (SCHO schools, CLAS classes,
+              ENR students), TIME_PERIOD, Osservazione
+
+3. school_age_population.csv
+   Content:   residents aged 3 to 18 by province, 1 January 2024
+   Source:    Istat, Demography in figures
+   Link:      https://demo.istat.it/app/?i=POS&l=en
+   Variables: age, province, residents
+
+4. pharmacies.csv
+   Content:   public and private pharmacies
+   Source:    Regione Piemonte, "Farmacie pubbliche e private" (CC BY 4.0)
+   Link:      https://www.dati.piemonte.it/#/catalogodetail/regpie_ckan_ckan2_yucca_sdp_smartdatanet.it_Sanita_arpe_farmacie_22171
+   Variables: cod_istat, desc_azienda
+
+5. doctor_surgeries.csv
+   Content:   family doctors and paediatricians with their surgeries, March 2021
+   Source:    Regione Piemonte, "Elenco dei medici di medicina generale e pediatri
+              di libera scelta con codice regionale" (CC BY 4.0)
+   Link:      https://www.dati.piemonte.it/#/catalogodetail/regpie_ckan_ckan2_yucca_sdp_smartdatanet.it_ElencoDeiMediciDiMedicinaGeneraleEPediatriDiLiberaSceltaConCodiceRegionale_16116
+   Variables: DENOMINAZAMBULATORIO, INDIRIZZOAMB, NUMEROCIVICOAMB, ISTATCOMUNEAMB
+
+6. Resident population by province, 1 January 2021
+   Entered in R/functions.R. Source: Istat, permanent census 2020
+   Link:      https://www.istat.it/it/files//2022/03/FOCUS-_Censimento-permanente-della-popolazione-in-Piemonte.pdf
